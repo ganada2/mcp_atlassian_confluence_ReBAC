@@ -4,6 +4,9 @@ version = "0.3.0"
 description = "Atlassian Confluence MCP Server with FastAPI and Apache Casbin ReBAC to prevent Confused Deputy attacks"
 requires-python = ">=3.11"
 
+[tool.fastapi]
+entrypoint = "mcp_server.http.app:app"
+
 [tool.vercel]
 entrypoint = "mcp_server.http.app:app"
 
