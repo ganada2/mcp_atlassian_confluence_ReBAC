@@ -32,4 +32,7 @@ authorizedService = AuthorizedConfluenceService(
     confluenceClient=confluenceClient,
 )
 mcpServer = createMcpServer(authorizedService)
-mcpHttpApp = mcpServer.streamable_http_app(streamable_http_path="/")
+mcpHttpApp = mcpServer.streamable_http_app(
+    streamable_http_path="/",
+    stateless_http=True,
+)

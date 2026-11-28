@@ -3,6 +3,7 @@ uvicorn[standard]>=0.32.0
 mcp>=1.2.0
 casbin>=1.36.0
 httpx>=0.28.0
+PyJWT>=2.10.0
 pydantic>=2.10.0
 pydantic-settings>=2.7.0
 pytest>=8.3.0
